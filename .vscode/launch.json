@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main (telemetria)",
+      "request": "launch",
+      "mainClass": "telemetria.Main",
+      "projectName": "telemetria-mapa"
+    }
+  ]
+}

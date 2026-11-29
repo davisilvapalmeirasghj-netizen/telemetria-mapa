@@ -1,0 +1,5 @@
+out/
+*.class
+
+# documento de entrega contem dados pessoais (nome e RA)
+entrega/
